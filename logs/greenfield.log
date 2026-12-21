@@ -1,0 +1,5 @@
+2026-11-27 01:02:31 DEBUG com.progressive.pull.GreenField - This is a DEBUG message
+2026-11-27 01:02:31 INFO  com.progressive.pull.GreenField - GreenField application started
+2026-11-27 01:02:31 WARN  com.progressive.pull.GreenField - This is a WARNING message
+2026-11-27 01:02:31 ERROR com.progressive.pull.GreenField - This is an ERROR message
+2026-11-27 01:02:31 FATAL com.progressive.pull.GreenField - This is a FATAL message
