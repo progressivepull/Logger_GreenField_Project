@@ -1,4 +1,4 @@
-package com.progressive.pull.logger;
+package com.pull;
 
 import org.apache.log4j.Logger;
 import org.apache.log4j.Level;
